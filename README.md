@@ -14,7 +14,6 @@ Passei anos instalando e mantendo a tecnologia que gera dados: redes, câmeras I
 | [Agentes agendados de chamados](https://github.com/juliocarvalho85/agentes-agendados-chamados) | Agentes de IA que atualizam planilha e painéis todo dia útil |
 | [Assistente de projetos elétricos](https://github.com/juliocarvalho85/assistente-projetos-eletricos) | IA para documentação técnica e comercial com planilha mestre |
 | [Limpeza de dados de e-commerce](https://github.com/juliocarvalho85/limpeza-dados-ecommerce-excel) | Tratamento de 450 registros no Excel |
-| [Storytelling de vendas online](https://github.com/juliocarvalho85/storytelling-vendas-online) | Apresentação executiva com insights de negócio |
 
 ## Ferramentas
 
