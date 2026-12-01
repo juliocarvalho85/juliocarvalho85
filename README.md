@@ -1,6 +1,7 @@
 # Olá, eu sou o Julio 👋
 
 **Analista de Dados Júnior em transição de carreira** · Recife, PE
+
 Pós-graduando em **Análise de Dados com IA** (CESAR School) · Fundador da TopService, empresa de tecnologia desde 2004
 
 Passei anos instalando e mantendo a tecnologia que gera dados: redes, câmeras IP, energia solar, recarga veicular e sistemas na nuvem. Agora estou aprendendo a fazer esses dados virarem decisão.
